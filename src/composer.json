@@ -1,0 +1,19 @@
+{
+    "name": "vendor/my-project",
+    "type": "project",
+    "require": {
+        "php": "^8.1",
+        "smarty/smarty": "^4.3"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        },
+        "files": [
+            "bootstrap/app.php",
+            "bootstrap/repository.php"
+        ]
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

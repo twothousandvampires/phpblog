@@ -1,0 +1,7 @@
+src/vendor/
+src/templates_c/*
+src/cache/*
+.DS_Store
+.idea/
+.vscode/
+*.log
